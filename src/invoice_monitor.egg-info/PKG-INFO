@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: invoice-monitor
+Version: 0.1.0
+Summary: Invoice forwarding monitor worker for Exchange 365
+Requires-Python: >=3.10
+Requires-Dist: pyodbc
+Requires-Dist: msal
+Requires-Dist: pydantic
+Requires-Dist: pydantic-settings
+Requires-Dist: python-dotenv
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
+Requires-Dist: black; extra == "dev"

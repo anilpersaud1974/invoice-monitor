@@ -1,0 +1,17 @@
+[Unit]
+Description=Invoice Monitor Worker
+Documentation=https://github.com/anomalyco/opencode
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=invoice-monitor
+Group=invoice-monitor
+WorkingDirectory=/opt/invoice-monitor
+EnvironmentFile=/opt/secrets/invoice-monitor/invoice-monitor.env
+ExecStart=/opt/invoice-monitor/.venv/bin/python -m invoice_monitor.main
+Restart=no
+
+[Install]
+WantedBy=multi-user.target

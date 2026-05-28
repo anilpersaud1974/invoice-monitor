@@ -1,0 +1,1 @@
+ALTER TABLE dbo.InvoiceCases ALTER COLUMN SentToAddress NVARCHAR(2000) NULL;

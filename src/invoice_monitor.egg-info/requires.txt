@@ -1,0 +1,11 @@
+pyodbc
+msal
+pydantic
+pydantic-settings
+python-dotenv
+
+[dev]
+pytest
+ruff
+mypy
+black
